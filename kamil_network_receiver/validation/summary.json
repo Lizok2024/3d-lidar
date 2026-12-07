@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "syntax": "passed",
+  "tests": "36",
+  "test_status": "passed",
+  "cli_loopback": "passed",
+  "packets": 120,
+  "points": 600,
+  "acknowledgements": 6,
+  "maxim_files_unchanged": 45,
+  "hardware_tested": false
+}

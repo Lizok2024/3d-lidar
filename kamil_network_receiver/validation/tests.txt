@@ -1,0 +1,41 @@
+test_maxim_python_encoder_decoder (test_compatibility.CompatibilityTests.test_maxim_python_encoder_decoder) ... ok
+test_real_cpp_packetizer (test_compatibility.CompatibilityTests.test_real_cpp_packetizer) ... ok
+test_concurrent_producers_consumers (test_core.BufferTests.test_concurrent_producers_consumers) ... ok
+test_drop_newest_partial_batch (test_core.BufferTests.test_drop_newest_partial_batch) ... ok
+test_get_batches_and_empty (test_core.BufferTests.test_get_batches_and_empty) ... ok
+test_invalid_capacity_limit (test_core.BufferTests.test_invalid_capacity_limit) ... ok
+test_defaults_and_ephemeral_port (test_core.ConfigTests.test_defaults_and_ephemeral_port) ... ok
+test_invalid_config (test_core.ConfigTests.test_invalid_config) ... ok
+test_batch_20_order (test_core.ParserTests.test_batch_20_order) ... ok
+test_empty_and_all_short_headers (test_core.ParserTests.test_empty_and_all_short_headers) ... ok
+test_encoder_rejects_invalid_values (test_core.ParserTests.test_encoder_rejects_invalid_values) ... ok
+test_invalid_header_fields (test_core.ParserTests.test_invalid_header_fields) ... ok
+test_known_wire_bytes (test_core.ParserTests.test_known_wire_bytes) ... ok
+test_nan_inf_any_axis (test_core.ParserTests.test_nan_inf_any_axis) ... ok
+test_random_float32_roundtrip (test_core.ParserTests.test_random_float32_roundtrip) ... ok
+test_real_flag_negative_zero_and_metadata (test_core.ParserTests.test_real_flag_negative_zero_and_metadata) ... ok
+test_truncation_and_extra_bytes (test_core.ParserTests.test_truncation_and_extra_bytes) ... ok
+test_gap_duplicate_and_late_distinct (test_core.SequenceTests.test_gap_duplicate_and_late_distinct) ... ok
+test_half_range_is_late (test_core.SequenceTests.test_half_range_is_late) ... ok
+test_history_is_bounded (test_core.SequenceTests.test_history_is_bounded) ... ok
+test_new_session_and_retired_packet (test_core.SequenceTests.test_new_session_and_retired_packet) ... ok
+test_wrap_without_gap (test_core.SequenceTests.test_wrap_without_gap) ... ok
+test_bind_failure_visible_to_caller (test_network.NetworkTests.test_bind_failure_visible_to_caller) ... ok
+test_duplicates_gaps_late_and_session (test_network.NetworkTests.test_duplicates_gaps_late_and_session) ... ok
+test_idempotent_lifecycle_and_context_exception (test_network.NetworkTests.test_idempotent_lifecycle_and_context_exception) ... ok
+test_idle_stop_bounded_and_port_released (test_network.NetworkTests.test_idle_stop_bounded_and_port_released) ... ok
+test_loopback_known_batch (test_network.NetworkTests.test_loopback_known_batch) ... ok
+test_malformed_then_valid_and_foreign (test_network.NetworkTests.test_malformed_then_valid_and_foreign) ... ok
+test_mock_direct_target_and_injected_gaps (test_network.NetworkTests.test_mock_direct_target_and_injected_gaps) ... ok
+test_mock_finite_stream_and_coordinates (test_network.NetworkTests.test_mock_finite_stream_and_coordinates) ... ok
+test_mock_timeout_without_subscription (test_network.NetworkTests.test_mock_timeout_without_subscription) ... ok
+test_queue_overflow_does_not_stop_network (test_network.NetworkTests.test_queue_overflow_does_not_stop_network) ... ok
+test_restart_resets_queue_and_stats (test_network.NetworkTests.test_restart_resets_queue_and_stats) ... ok
+test_stats_snapshot_is_independent (test_network.NetworkTests.test_stats_snapshot_is_independent) ... ok
+test_subscription_ack_and_heartbeat (test_network.NetworkTests.test_subscription_ack_and_heartbeat) ... ok
+test_transient_send_and_receive_errors (test_network.NetworkTests.test_transient_send_and_receive_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.495s
+
+OK
